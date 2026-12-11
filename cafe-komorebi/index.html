@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>カフェ「こもれび」公式サイト（架空）</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <!-- ロゴ -->
+      <a href="index.html" class="header-logo">
+        <img src="images/logo.png" alt="ロゴ　トップページに戻る" />
+      </a>
+
+      <!-- PCナビゲーション -->
+      <nav id="nav-pc">
+        <ul>
+          <li><a href="index.html" class="current">トップ</a></li>
+          <li><a href="menu.html">メニュー</a></li>
+          <li><a href="access.html">店舗情報</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <!-- スマホ用メニューボタン -->
+      <button type="button" id="menu-sp" aria-label="メニューを開く">
+        <img src="images/menu.png" alt="メニュー開く" />
+      </button>
+
+      <!-- スマホ用ナビゲーション -->
+      <nav id="nav-sp">
+        <ul>
+          <li>
+            <button type="button" id="close" aria-label="メニューを閉じる">
+              <img src="images/menu.png" alt="メニュー閉じる" />
+            </button>
+          </li>
+
+          <li>
+            <a class="menu" href="index.html">トップ</a>
+          </li>
+
+          <li>
+            <a class="menu" href="menu.html">メニュー</a>
+          </li>
+
+          <li>
+            <a class="menu" href="access.html">店舗情報</a>
+          </li>
+
+          <li>
+            <a class="menu" href="contact.html">お問い合わせ</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- ここにメインビジュアル -->
+      <section class="main-visual">
+        <h1>木漏れ日の下で、ひと息。</h1>
+        <img
+          src="images/main-image.jpg"
+          alt="メインビジュアル（カフェこもれびの店内）"
+        />
+      </section>
+
+      <!--お店について-->
+      <section class="introduction">
+        <h2>お店について</h2>
+        <p>
+          カフェ「こもれび」は、自然の中でゆったりとした時間を過ごせるカフェです。<br />
+          厳選されたコーヒー豆を使用した香り高いコーヒーや、季節のフルーツを使ったスイーツをご用意しております。<br />
+          木漏れ日の下で、心地よいひとときをお楽しみください。
+        </p>
+      </section>
+
+      <section class="recommended-menu">
+        <h2>おすすめメニュー</h2>
+        <div class="recommended-menu-items">
+          <!-- 商品1カフェオレ -->
+          <article class="recommended-menu-item">
+            <h3>カフェオレ</h3>
+
+            <img
+              class="recommended-menu-image"
+              src="images/cafe-ore.png"
+              alt="カフェオレ"
+            />
+
+            <p>価格：550円（税込）</p>
+          </article>
+
+          <!-- 商品2 自家製プリン-->
+          <article class="recommended-menu-item">
+            <h3>自家製プリン</h3>
+
+            <img
+              class="recommended-menu-image"
+              src="images/pudding.png"
+              alt="自家製プリン"
+            />
+
+            <p>価格：500円（税込）</p>
+          </article>
+          <!-- 商品3バタートースト -->
+          <article class="recommended-menu-item">
+            <h3>バタートースト</h3>
+
+            <img
+              class="recommended-menu-image"
+              src="images/butter-toast.png"
+              alt="バタートースト"
+            />
+
+            <p>価格：450円（税込）</p>
+          </article>
+        </div>
+        <a href="menu.html" class="access-guide-link"> メニューをもっと見る </a>
+      </section>
+
+      <!-- 店舗情報へ案内ボタン -->
+      <section class="access-guide">
+        <h2>アクセス</h2>
+
+        <p class="access-guide-text">
+          自然に囲まれたカフェ「こもれび」へ。
+          店舗の所在地や営業時間など、詳しい情報はこちらからご確認いただけます。
+        </p>
+
+        <a href="access.html" class="access-guide-link">店舗情報はこちら</a>
+      </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <p class="footer-logo">カフェ「こもれび」</p>
+      <p>東京都〇〇区〇〇 1-2-3（架空）</p>
+      <p>営業時間：8:00〜18:00（水曜定休）</p>
+      <p class="copyright">© 2026 Cafe Komorebi</p>
+    </footer>
+  </body>
+</html>

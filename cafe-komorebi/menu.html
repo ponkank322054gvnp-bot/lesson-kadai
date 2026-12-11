@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>メニュー｜カフェ「こもれび」</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <!-- ロゴ -->
+      <a href="index.html" class="header-logo">
+        <img src="images/logo.png" alt="ロゴ　トップページに戻る" />
+      </a>
+
+      <!-- PCナビゲーション -->
+      <nav id="nav-pc">
+        <ul>
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="menu.html" class="current">メニュー</a></li>
+          <li><a href="access.html">店舗情報</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+
+      <!-- スマホ用メニューボタン -->
+     <button type="button" id="menu-sp" aria-label="メニューを開く">
+        <img src="images/menu.png" alt="メニュー開く" />
+      </button>
+      <!-- スマホ用ナビゲーション -->
+      <nav id="nav-sp">
+        <ul>
+          <li>
+            <button type="button" id="close" aria-label="メニューを閉じる">
+              <img src="images/menu.png" alt="メニュー閉じる" />
+            </button>
+          </li>
+
+          <li>
+            <a class="menu" href="index.html">トップ</a>
+          </li>
+
+          <li>
+            <a class="menu" href="menu.html">メニュー</a>
+          </li>
+
+          <li>
+            <a class="menu" href="access.html">店舗情報</a>
+          </li>
+
+          <li>
+            <a class="menu" href="contact.html">お問い合わせ</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1 id="menu-lineup">メニュー</h1>
+
+      <section>
+        <h2>ドリンク</h2>
+        <div class="menu-items">
+          <article class="menu-item">
+            <h3>カフェオレ</h3>
+            <img src="images/cafe-ore.png" alt="カフェオレ" />
+            <p>550円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>カフェラテ</h3>
+            <img src="images/cafe-latte.png" alt="カフェラテ" />
+            <p>600円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>アイスコーヒー</h3>
+            <img src="images/ice-cofee.png" alt="アイスコーヒー" />
+            <p>500円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>アイスティー</h3>
+            <img src="images/ice-tea.png" alt="アイスティー" />
+            <p>500円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>抹茶ラテ</h3>
+            <img src="images/matcha-latte.png" alt="抹茶ラテ" />
+            <p>650円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>ソイラテ</h3>
+            <img src="images/soy-latte.png" alt="ソイラテ" />
+            <p>550円（税込）</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>フード</h2>
+        <div class="menu-items">
+          <article class="menu-item">
+            <h3>バタートースト</h3>
+            <img src="images/butter-toast.png" alt="バタートースト" />
+            <p>450円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>自家製プリン</h3>
+            <img src="images/pudding.png" alt="自家製プリン" />
+            <p>500円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>チーズケーキ</h3>
+            <img src="images/cheese-cake.png" alt="チーズケーキ" />
+            <p>600円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>季節のフルーツタルト</h3>
+            <img src="images/fruit-tart.png" alt="季節のフルーツタルト" />
+            <p>550円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>たまごサンドイッチ</h3>
+            <img src="images/egg-sandwich.png" alt="たまごサンドイッチ" />
+            <p>600円（税込）</p>
+          </article>
+          <article class="menu-item">
+            <h3>クロックムッシュ</h3>
+            <img src="images/chrome-monsieur.png" alt="クロックムッシュ" />
+            <p>650円（税込）</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <!-- フッター -->
+    <footer class="footer">
+      <p class="footer-logo">カフェ「こもれび」</p>
+      <p>東京都〇〇区〇〇 1-2-3（架空）</p>
+      <p>営業時間：8:00〜18:00（水曜定休）</p>
+      <p class="copyright">© 2026 Cafe Komorebi</p>
+    </footer>
+  </body>
+</html>
